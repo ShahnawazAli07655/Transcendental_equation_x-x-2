@@ -98,7 +98,7 @@ $$
 x_{\mathrm{exact}}=1.55961046946236934997
 $$
 
-It is taken from Wolfram Alpha
+It is taken from [Wolfram Alpha](Wolfram.png)
 ## 3. Numerical Methods
 
 The equation is solved using four numerical root-finding methods:
@@ -106,7 +106,7 @@ The equation is solved using four numerical root-finding methods:
 1. **[Bisection Method](bisection.py):** Repeatedly divides an interval containing a root into two halves.
 2. **[Newton-Raphson Method](NR.py):** Uses the function and its derivative to obtain successive approximations.
 3. **[Secant Method](secant.py):** Uses two previous approximations to estimate the next root without explicitly calculating the derivative.
-4. **[Regula Falsi Method](Regula_Falsi.py) Uses linear interpolation between two points that bracket the root.
+4. **[Regula Falsi Method](Regula_Falsi.py):** Uses linear interpolation between two points that bracket the root.
 
 
 
@@ -116,9 +116,17 @@ Each method is implemented in a separate Python script.
 
 ### 4.1 Graph of y = x ^ x
 
+[View Python Code](conference_minimum_value.py)
+
+![Graph of x^x](convergenceoutput.png)
+
 The graph illustrates the variation of x^x with $x$ and identifies its minimum value at $x=1/e$.
 
 ### 4.2 Convergence of Numerical Methods
+
+[View Python Code](convergence.py)
+
+![Convergence Graph](convergenceoutput.png)
 
 The convergence behaviour is examined using the absolute residual:
 
@@ -131,6 +139,10 @@ where $x_n$ is the approximate root at the $n$-th iteration.
 The graph compares how rapidly the residual decreases for the four numerical methods.
 
 ### 4.3 Absolute Error Comparison
+
+[View Python Code](absolute_error_graph.py)
+
+![Absolute Error Graph](erroroutput.png)
 
 The absolute error is calculated using:
 
@@ -173,7 +185,7 @@ $$
 ## 7. Repository Structure
 
 ```text
-Numerical-Investigation-x-power-x/
+
 │
 ├── conference_minimum_value.py
 ├── NR.py
@@ -183,7 +195,6 @@ Numerical-Investigation-x-power-x/
 ├── convergence.py
 ├── absolute_error_graph.py
 │
-├── outputs/
 │   ├── NRoutput.png
 │   ├── Bisectionoutput.png
 │   ├── secantoutput.png
@@ -195,6 +206,8 @@ Numerical-Investigation-x-power-x/
 │
 └── README.md
 ```
+
+
 
 ## 8. Conclusion
 
