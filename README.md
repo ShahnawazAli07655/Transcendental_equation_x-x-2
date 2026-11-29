@@ -171,13 +171,13 @@ $$
 ```text
 Numerical-Investigation-x-power-x/
 │
-├── Graph_x_power_x.py
-├── Newton_Raphson.py
-├── Bisection.py
-├── Secant.py
+├── conference_minimum_value.py
+├── NR.py
+├── bisection.py
+├── secant.py
 ├── Regula_Falsi.py
-├── Convergence_of_Methods.py
-├── Absolute_Error_Comparison.py
+├── convergence.py
+├── absolute_error_graph.py
 │
 ├── outputs/
 │   ├── NRoutput.png
