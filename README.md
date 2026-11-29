@@ -5,7 +5,7 @@
 This project presents a mathematical and computational investigation of the transcendental equation:
 
 $$
-x**x = 2
+x^x = 2
 $$
 
 The project explores the mathematical properties of the function $f(x)=x**x$, determines its minimum value, and solves the equation numerically using four different root-finding methods.
@@ -17,13 +17,13 @@ Python is used to implement the numerical algorithms, calculate approximate root
 Consider the function:
 
 $$
-f(x)=x**x,\qquad x>0
+f(x)=x^x,\qquad x>0
 $$
 
 Taking the natural logarithm:
 
 $$
-\ln f(x)=x\ln x
+\ln (f(x))=x\ln x
 $$
 
 Differentiating with respect to $x$:
