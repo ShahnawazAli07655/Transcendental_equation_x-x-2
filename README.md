@@ -118,7 +118,7 @@ Each method is implemented in a separate Python script.
 
 [View Python Code](conference_minimum_value.py)
 
-![Graph of x^x](convergenceoutput.png)
+![Graph of x^x](minoutput.png)
 
 The graph illustrates the variation of x^x with $x$ and identifies its minimum value at $x=1/e$.
 
