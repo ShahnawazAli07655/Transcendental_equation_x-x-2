@@ -5,10 +5,10 @@
 This project presents a mathematical and computational investigation of the transcendental equation:
 
 $$
-x^x = 2
+x ^ x = 2
 $$
 
-The project explores the mathematical properties of the function $f(x)=x**x$, determines its minimum value, and solves the equation numerically using four different root-finding methods.
+The project explores the mathematical properties of the function $f(x)=x ^ x$, determines its minimum value, and solves the equation numerically using four different root-finding methods.
 
 Python is used to implement the numerical algorithms, calculate approximate roots, study convergence behaviour, and compare absolute errors.
 
@@ -17,7 +17,7 @@ Python is used to implement the numerical algorithms, calculate approximate root
 Consider the function:
 
 $$
-f(x)=x^x,\qquad x>0
+f(x)=x ^ x,\qquad x>0
 $$
 
 Taking the natural logarithm:
@@ -29,7 +29,7 @@ $$
 Differentiating with respect to $x$:
 
 $$
-f'(x)=x^x(1+\ln x)
+f'(x)=x ^ x (1+\ln x)
 $$
 
 For the stationary point:
@@ -47,7 +47,7 @@ $$
 The second derivative is:
 
 $$
-f''(x)=x^x\left[(1+\ln x)^2+\frac{1}{x}\right]
+f''(x)=x ^x \left[(1+\ln x)^2+\frac{1}{x}\right]
 $$
 
 Since $f''(x)>0$ for $x>0$, the stationary point is a minimum.
@@ -55,14 +55,14 @@ Since $f''(x)>0$ for $x>0$, the stationary point is a minimum.
 The minimum value is:
 
 $$
-\boxed{f_{\min}=e^{-1/e}\approx 0.6922006}
+\boxed{f_{\min}=e ^ (-1/e)\approx 0.6922006}
 $$
 
 This minimum determines the number of positive real solutions of $x^x=C$:
 
-- If $C<e^{-1/e}$, there are no positive real solutions.
-- If $C=e^{-1/e}$, there is one positive real solution.
-- If $C>e^{-1/e}$, there are two positive real solutions.
+- If $C<e ^ (-1/e)$, there are no positive real solutions.
+- If $C=e ^ (-1/e)$, there is one positive real solution.
+- If $C>e ^ (-1/e)$, there are two positive real solutions.
 
 For this project, $C=2$. Therefore, two positive real solutions exist. The numerical comparison focuses on the solution greater than 1.
 
@@ -71,7 +71,7 @@ For this project, $C=2$. Therefore, two positive real solutions exist. The numer
 The equation:
 
 $$
-x^x=2
+x ^ x=2
 $$
 
 Taking the natural logarithm:
