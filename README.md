@@ -103,10 +103,12 @@ It is taken from Wolfram Alpha
 
 The equation is solved using four numerical root-finding methods:
 
-1. **Bisection Method:** Repeatedly divides an interval containing a root into two halves.
-2. **Newton-Raphson Method:** Uses the function and its derivative to obtain successive approximations.
-3. **Secant Method:** Uses two previous approximations to estimate the next root without explicitly calculating the derivative.
-4. **Regula Falsi Method:** Uses linear interpolation between two points that bracket the root.
+1. **[Bisection Method](bisection.py):** Repeatedly divides an interval containing a root into two halves.
+2. **[Newton-Raphson Method](NR.py):** Uses the function and its derivative to obtain successive approximations.
+3. **[Secant Method](secant.py):** Uses two previous approximations to estimate the next root without explicitly calculating the derivative.
+4. **[Regula Falsi Method](Regula_Falsi.py) Uses linear interpolation between two points that bracket the root.
+
+
 
 Each method is implemented in a separate Python script.
 
@@ -114,7 +116,7 @@ Each method is implemented in a separate Python script.
 
 ### 4.1 Graph of y = x ^ x
 
-The graph illustrates the variation of $x^x$ with $x$ and identifies its minimum value at $x=1/e$.
+The graph illustrates the variation of x^x with $x$ and identifies its minimum value at $x=1/e$.
 
 ### 4.2 Convergence of Numerical Methods
 
@@ -139,6 +141,8 @@ $$
 This graph compares the accuracy of the numerical approximations with respect to the reference solution.
 
 Both graphs use a logarithmic scale on the vertical axis.
+
+
 
 ## 5. Numerical Results
 
