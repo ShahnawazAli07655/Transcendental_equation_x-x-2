@@ -1,0 +1,1 @@
+# Transcendental_equation_x-x-2
