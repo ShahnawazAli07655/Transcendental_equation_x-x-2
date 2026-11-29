@@ -47,7 +47,7 @@ $$
 The second derivative is:
 
 $$
-f''(x)=x ^x \left[(1+\ln x)^2+\frac{1}{x}\right]
+f''(x)=x ^ x \left[(1+\ln x)^2+\frac{1}{x}\right]
 $$
 
 Since $f''(x)>0$ for $x>0$, the stationary point is a minimum.
@@ -55,7 +55,7 @@ Since $f''(x)>0$ for $x>0$, the stationary point is a minimum.
 The minimum value is:
 
 $$
-\boxed{f_{\min}=e ^ (-1/e)\approx 0.6922006}
+\boxed{f_{\min}=\exp((-1/e))\approx 0.6922006}
 $$
 
 This minimum determines the number of positive real solutions of $x^x=C$:
@@ -112,7 +112,7 @@ Each method is implemented in a separate Python script.
 
 ## 4. Graphical Analysis
 
-### 4.1 Graph of y = x^x
+### 4.1 Graph of y = x ^ x
 
 The graph illustrates the variation of $x^x$ with $x$ and identifies its minimum value at $x=1/e$.
 
