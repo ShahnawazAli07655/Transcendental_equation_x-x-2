@@ -47,7 +47,7 @@ $$
 The second derivative is:
 
 $$
-f''(x)=x ^ x \left[(1+\ln x)^2+\frac{1}{x}\right]
+f''(x)= x \pow( x )\left[(1+\ln x)\pow(2)+\frac{1}{x}\right]
 $$
 
 Since $f''(x)>0$ for $x>0$, the stationary point is a minimum.
