@@ -4,11 +4,11 @@
 
 This project presents a mathematical and computational investigation of the transcendental equation:
 
-$$
-x ^ x = 2
-$$
 
-The project explores the mathematical properties of the function $f(x)=x ^ x$, determines its minimum value, and solves the equation numerically using four different root-finding methods.
+x ^ x = 2
+
+
+The project explores the mathematical properties of the function f(x)=x ^ x , determines its minimum value, and solves the equation numerically using four different root-finding methods.
 
 Python is used to implement the numerical algorithms, calculate approximate roots, study convergence behaviour, and compare absolute errors.
 
@@ -16,9 +16,9 @@ Python is used to implement the numerical algorithms, calculate approximate root
 
 Consider the function:
 
-$$
-f(x)=x ^ x,\qquad x>0
-$$
+
+f(x)=x ^ x,for x>0
+
 
 Taking the natural logarithm:
 
@@ -29,7 +29,7 @@ $$
 Differentiating with respect to $x$:
 
 $$
-f'(x)=x ^ x (1+\ln x)
+f'(x)=x to the power( x (1+\ln x) )
 $$
 
 For the stationary point:
@@ -60,9 +60,9 @@ $$
 
 This minimum determines the number of positive real solutions of $x^x=C$:
 
-- If $C<e ^ (-1/e)$, there are no positive real solutions.
-- If $C=e ^ (-1/e)$, there is one positive real solution.
-- If $C>e ^ (-1/e)$, there are two positive real solutions.
+- If $C<\exp((-1/e))$, there are no positive real solutions.
+- If $C=\exp((-1/e))$, there is one positive real solution.
+- If $C>\exp((-1/e))$, there are two positive real solutions.
 
 For this project, $C=2$. Therefore, two positive real solutions exist. The numerical comparison focuses on the solution greater than 1.
 
@@ -70,9 +70,9 @@ For this project, $C=2$. Therefore, two positive real solutions exist. The numer
 
 The equation:
 
-$$
+
 x ^ x=2
-$$
+
 
 Taking the natural logarithm:
 
@@ -80,7 +80,7 @@ $$
 x\ln x=\ln 2
 $$
 
-Define:
+We define:
 
 $$
 f(x)=x\ln x-\ln 2
@@ -98,6 +98,7 @@ $$
 x_{\mathrm{exact}}=1.55961046946236934997
 $$
 
+It is taken from Wolfram Alpha
 ## 3. Numerical Methods
 
 The equation is solved using four numerical root-finding methods:
