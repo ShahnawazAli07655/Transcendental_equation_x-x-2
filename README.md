@@ -41,7 +41,7 @@ $$
 Therefore,
 
 $$
-x=\frac{1}{e}
+x=\frac{1}/{e}
 $$
 
 The second derivative is:
