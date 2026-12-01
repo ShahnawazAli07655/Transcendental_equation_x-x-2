@@ -163,9 +163,9 @@ The following results were obtained from the numerical programs:
 | Numerical Method | Approximate Root | Reported Loops | Console output |
 |---|---:|---:|---:|
 | Newton-Raphson | 1.55961046946 | 3 |  [View](NRoutput.png)
-| Bisection | 1.559610366821289 | 19 | [View](NRoutput.png)
-| Secant | 1.55961046946624 | 6 | [View](NRoutput.png)
-| Regula Falsi | 1.5596085403851447 | 8 | [View](NRoutput.png)
+| Bisection | 1.559610366821289 | 19 | [View](Bisectionoutput.png)
+| Secant | 1.55961046946624 | 6 | [View](secantoutput.png)
+| Regula Falsi | 1.5596085403851447 | 8 | [View](regulaoutput.png)
 
 The absolute error is calculated as:
 
