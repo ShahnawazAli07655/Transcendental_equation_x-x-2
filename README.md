@@ -124,7 +124,7 @@ The graph illustrates the variation of x^x with $x$ and identifies its minimum v
 
 ### 4.2 Convergence of Numerical Methods
 
-[View Python Code](convergence.py)
+[View Python Code](Convergence.py)
 
 ![Convergence Graph](convergenceoutput.png)
 
