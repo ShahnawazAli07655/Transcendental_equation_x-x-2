@@ -160,12 +160,12 @@ Both graphs use a logarithmic scale on the vertical axis.
 
 The following results were obtained from the numerical programs:
 
-| Numerical Method | Approximate Root | Reported Loops |
-|---|---:|---:|
-| Newton-Raphson | 1.55961046946 | 3 |
-| Bisection | 1.559610366821289 | 19 |
-| Secant | 1.55961046946624 | 6 |
-| Regula Falsi | 1.5596085403851447 | 8 |
+| Numerical Method | Approximate Root | Reported Loops | Console output |
+|---|---:|---:|---:|
+| Newton-Raphson | 1.55961046946 | 3 |  [View](NRoutput.png)
+| Bisection | 1.559610366821289 | 19 | [View](NRoutput.png)
+| Secant | 1.55961046946624 | 6 | [View](NRoutput.png)
+| Regula Falsi | 1.5596085403851447 | 8 | [View](NRoutput.png)
 
 The absolute error is calculated as:
 
