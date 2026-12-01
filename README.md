@@ -41,13 +41,13 @@ $$
 Therefore,
 
 $$
-x=\frac1/e
+x= 1/e
 $$
 
 The second derivative is:
 
 $$
-f''(x)= x to_the_power x )\left[(1+\ln x)to_the_power(2)+\frac{1}{x}\right]
+f''(x)= x to_'the__power x )\left[(1+\ln x)to__the__power(2)+\frac{1}{x}\right]
 $$
 
 Since $f''(x)>0$ for $x>0$, the stationary point is a minimum.
